@@ -1,0 +1,288 @@
+{
+  "site": "https://reklame.bengkel.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/404/",
+      "score": 56,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/author/um87cxgovlzk/",
+      "score": 60,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/baliho/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/billboard/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/blog/",
+      "score": 60,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/branding-mobil/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/general/",
+      "score": 60,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/huruf-timbul/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/katalog/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/kontak/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/neon-box/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/neon-flex/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/papan-nama/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/perizinan-pajak/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/post-1/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/post-2/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/post-3/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/reklame/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/running-text/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/tentang/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/totem-sign/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/videotron/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
